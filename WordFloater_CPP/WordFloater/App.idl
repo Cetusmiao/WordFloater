@@ -1,0 +1,7 @@
+namespace WordFloater
+{
+    runtimeclass App : Microsoft.UI.Xaml.Application
+    {
+        App();
+    }
+}

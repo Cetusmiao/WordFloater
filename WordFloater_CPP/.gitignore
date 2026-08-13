@@ -1,0 +1,28 @@
+# 构建产物
+.vs/
+x64/
+x86/
+Debug/
+Release/
+DebugWin32/
+ReleaseWin32/
+*.user
+*.aps
+*.tlog
+*.lastbuildstate
+*.unsuccessfulbuild
+*.cache
+*.pdb
+*.ilk
+*.obj
+*.idb
+
+# WinUI/XAML 生成
+Generated Files/
+GeneratedFiles/
+
+# NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+project.lock.json

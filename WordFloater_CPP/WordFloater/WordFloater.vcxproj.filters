@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Models">
+      <UniqueIdentifier>{a1a1a1a1-1111-1111-1111-111111111111}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{b2b2b2b2-2222-2222-2222-222222222222}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controls">
+      <UniqueIdentifier>{c3c3c3c3-3333-3333-3333-333333333333}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Views">
+      <UniqueIdentifier>{d4d4d4d4-4444-4444-4444-444444444444}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="App">
+      <UniqueIdentifier>{e5e5e5e5-5555-5555-5555-555555555555}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Models\Word.h"><Filter>Models</Filter></ClInclude>
+    <ClInclude Include="Data\Config.h"><Filter>Data</Filter></ClInclude>
+    <ClInclude Include="Data\CsvManager.h"><Filter>Data</Filter></ClInclude>
+    <ClInclude Include="Data\WordData.h"><Filter>Data</Filter></ClInclude>
+    <ClInclude Include="Controls\LetterBox.h"><Filter>Controls</Filter></ClInclude>
+    <ClInclude Include="App.xaml.h"><Filter>App</Filter></ClInclude>
+    <ClInclude Include="Views\MainWindow.xaml.h"><Filter>Views</Filter></ClInclude>
+    <ClInclude Include="Views\FloatingWindow.h"><Filter>Views</Filter></ClInclude>
+    <ClInclude Include="Views\SettingsDialog.h"><Filter>Views</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp" />
+    <ClCompile Include="Data\Config.cpp"><Filter>Data</Filter></ClCompile>
+    <ClCompile Include="Data\CsvManager.cpp"><Filter>Data</Filter></ClCompile>
+    <ClCompile Include="Data\WordData.cpp"><Filter>Data</Filter></ClCompile>
+    <ClCompile Include="Controls\LetterBox.cpp"><Filter>Controls</Filter></ClCompile>
+    <ClCompile Include="App.xaml.cpp"><Filter>App</Filter></ClCompile>
+    <ClCompile Include="Views\MainWindow.xaml.cpp"><Filter>Views</Filter></ClCompile>
+    <ClCompile Include="Views\FloatingWindow.cpp"><Filter>Views</Filter></ClCompile>
+    <ClCompile Include="Views\SettingsDialog.cpp"><Filter>Views</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Midl Include="App.idl"><Filter>App</Filter></Midl>
+    <Midl Include="Views\MainWindow.idl"><Filter>Views</Filter></Midl>
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml"><Filter>App</Filter></ApplicationDefinition>
+    <Page Include="Views\MainWindow.xaml"><Filter>Views</Filter></Page>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.manifest"><Filter>App</Filter></None>
+    <None Include="Data\builtin.csv"><Filter>Data</Filter></None>
+  </ItemGroup>
+</Project>
